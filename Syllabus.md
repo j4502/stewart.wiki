@@ -1,21 +1,32 @@
 ## Welcome to J4502!
 
-**Week 1**
-Introductions and course expectations.
+### Week 1
 
-**Week 2**
+**August 24**
+Introduction to course, review syllabus and go over course expectations.
 
+**August 26**
+Begin web standards.
 
-**Week 3**
+### Week 2
 
-**Week 4**
+**August 31**
+Continue web standards.
 
-**Week 5**
+**September 2**
 
-**Week 6**
+### Week 3
 
-**Week 7**
+**September 7**
+No class for Labor Day Holiday. Enjoy it!
 
-**Week 8**
+**September 9**
+Introduce projects.
 
-**Week 9**
+### Week 4
+
+**September 14**
+
+**September 16**
+
+**September 21**
