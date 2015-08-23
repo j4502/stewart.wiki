@@ -41,7 +41,8 @@ Lecture: Introduce project options + grading rubric.
 
 **September 14**
 
-Lab: Meet your team!
+Lecture: User-centered design, who we build for and why.
+(Teams Assigned)
 
 **September 16**
 
@@ -49,61 +50,92 @@ Lab: Meet your team!
 
 **September 21**
 
-Lecture: User-centered design, who we build for and why.
+Lecture: UCD Part 2
 
 **September 23**
 
 Lecture: Accessibility
-Assignment: User testing
+Assignment due: User testing favorite website
 
 ### Week 6
 **September 28**
 
-Lecture: Accessibility
+Lab: Work on creative brief
 
 **September 30**
+
+Lecture: Intro to Prototyping
+Assignment due: Creative brief
 
 ### Week 7
 
 **October 5**
 
+Lecture: Mobile design best practices
+
 **October 7**
+
+Lab: Prototyping work day
 
 ### Week 8
 
 **October 12**
 
+Lecture: Storyboards
+Assignment: Sketches due EOD 
+
 **October 14**
+
+Lab: Storyboards work day
 
 ### Week 9
 
 **October 19**
+Lecture: Website Basics: Structure
 
 **October 21**
+Lecture: Website Basics: Structure
 
 ### Week 10
 
 **October 26**
 
+Lecture: Website Basics: Navigation
+Assignment: index.html due
+
 **October 28**
+
+Lecture: Intro to CSS
 
 ### Week 11
 
 **November 2**
 
+Lecture: CSS continued
+
 **November 4**
+
+Lecture: Debugging in the inspector
 
 ### Week 12
 
 **November 9**
 
+Lab: Styling
+
 **November 11**
+
+Lab: Styling
 
 ### Week 13
 
 **November 16**
 
+Lecture: TBD
+
 **November 18**
+
+Lecture: TBD
 
 ### Week 14
 
@@ -119,13 +151,21 @@ No class for Thanksgiving Break.
 
 **November 30**
 
+1st draft presentations?
+
 **December 2**
+
+1st draft presentations?
 
 ### Week 16
 
 **December 7**
 
+Lab: One-on-one feedback
+
 **December 9**
+
+Lab: work day
 
 **December 14**
 
