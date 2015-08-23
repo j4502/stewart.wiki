@@ -8,165 +8,59 @@ My primary goal is to expose you to industry-standard expectations and give you 
 
 Class participation is required in this course. You are **expected** to give constructive design feedback to your peers.
 
+***
 
-### Week 1
+| Week | Date  | Topic                                                                    |
+|------|-------|--------------------------------------------------------------------------|
+|Week 1|Aug. 24|Lecture: Intro to course, review syllabus and go over course expectations.|
+|Week 1|Aug. 26|Lecture: Web standards|
+|Week 2|Aug. 31|Lecture: Web standards|
+|Week 2|Sept. 2|Lecture: Web standards|
+|Week 3|Sept. 7|No class. (Labor Day Holiday) Enjoy it! :fallen_leaf:|
+|Week 3|Sept. 9|Lecture: Introduce project options + grading rubric.|
+|Week 4|Sept. 14|Lecture: User-centered design, who we build for and why. (Teams assigned)|
+|Week 4|Sept. 16|Lecture: UCD Part 2|
+|Week 5|Sept. 21|TBD|
+|Week 5|Sept. 23|Lecture: Accessibility|
+|Week 6|Sept. 28|Lab: Work on creative brief|
+|Week 6|Sept. 30|Lecture: Intro to Prototyping|
+|Week 7|Oct. 5|Lecture: Mobile design best practices|
+|Week 7|Oct. 7|Lab: Prototyping work day|
+|Week 8|Oct. 12|Lecture: Storyboards|
+|Week 8|Oct. 14|Lab: Storyboards work day|
+|Week 9|Oct. 19|Lecture: Website Basics: Structure|
+|Week 9|Oct. 21|Lecture: Website Basics: Structure|
+|Week 10|Oct. 26|Lecture: Website Basics: Navigation|
+|Week 10|Oct. 28|Lecture: Intro to CSS|
+|Week 11|Nov. 2|Lecture: CSS continued|
+|Week 11|Nov. 4|Lecture: Debugging in the inspector|
+|Week 12|Nov. 9|Lab: Styling|
+|Week 12|Nov. 11|Lab: Styling|
+|Week 13|Nov. 16|Lecture: TBD|
+|Week 13|Nov. 18|Lecture: TBD|
+|Week 14|Nov. 23|No class for Thanksgiving Break. Enjoy it! :poultry_leg:|
+|Week 14|Nov. 25|No class for Thanksgiving Break. Enjoy it! :poultry_leg:|
+|Week 15|Nov. 30|Presentations (1st Draft)|
+|Week 15|Dec. 2|Presentations (1st Draft)|
+|Week 16|Dec. 7|Lab: One-on-one feedback|
+|Week 16|Dec. 9|Lab: work day|
+|Finals|Dec. 14|Final presentations!|
 
-**August 24**
 
-Lecture: Introduction to course, review syllabus and go over course expectations.
-
-**August 26**
-
-Lecture: Web standards
-
-### Week 2
-
-**August 31**
-
-Lecture: Web standards
-
-**September 2**
-
-### Week 3
-
-**September 7**
-
-No class for Labor Day Holiday. Enjoy it!
-
-**September 9**
-
-Lecture: Introduce project options + grading rubric.
-
-### Week 4
-
-**September 14**
-
-Lecture: User-centered design, who we build for and why.
-(Teams Assigned)
-
-**September 16**
-
-### Week 5
-
-**September 21**
-
-Lecture: UCD Part 2
+### Milestones and due dates
 
 **September 23**
 
-Lecture: Accessibility
 Assignment due: User testing favorite website
-
-### Week 6
-**September 28**
-
-Lab: Work on creative brief
 
 **September 30**
 
-Lecture: Intro to Prototyping
 Assignment due: Creative brief
-
-### Week 7
-
-**October 5**
-
-Lecture: Mobile design best practices
-
-**October 7**
-
-Lab: Prototyping work day
-
-### Week 8
 
 **October 12**
 
-Lecture: Storyboards
 Assignment: Sketches due EOD 
-
-**October 14**
-
-Lab: Storyboards work day
-
-### Week 9
-
-**October 19**
-Lecture: Website Basics: Structure
-
-**October 21**
-Lecture: Website Basics: Structure
-
-### Week 10
 
 **October 26**
 
-Lecture: Website Basics: Navigation
 Assignment: index.html due
-
-**October 28**
-
-Lecture: Intro to CSS
-
-### Week 11
-
-**November 2**
-
-Lecture: CSS continued
-
-**November 4**
-
-Lecture: Debugging in the inspector
-
-### Week 12
-
-**November 9**
-
-Lab: Styling
-
-**November 11**
-
-Lab: Styling
-
-### Week 13
-
-**November 16**
-
-Lecture: TBD
-
-**November 18**
-
-Lecture: TBD
-
-### Week 14
-
-**November 23**
-
-No class for Thanksgiving Break.
-
-**November 25**
-
-No class for Thanksgiving Break.
-
-### Week 15
-
-**November 30**
-
-1st draft presentations?
-
-**December 2**
-
-1st draft presentations?
-
-### Week 16
-
-**December 7**
-
-Lab: One-on-one feedback
-
-**December 9**
-
-Lab: work day
-
-**December 14**
-
-Final presentations.
