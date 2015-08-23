@@ -10,8 +10,8 @@ Class participation is required in this course. You are **expected** to give con
 
 ***
 
-| Week | Date  | Topic                                                                    |
-|------|-------|--------------------------------------------------------------------------|
+| Week | Date  | Topic|
+|------|-----------------|-----------------------------------------------------------|
 |1|Aug. 24|Lecture: Intro to course, review syllabus and go over course expectations.|
 |1|Aug. 26|Lecture: Web standards|
 |2|Aug. 31|Lecture: Web standards|
@@ -23,7 +23,7 @@ Class participation is required in this course. You are **expected** to give con
 |5|Sept. 21|TBD|
 |5|Sept. 23|Lecture: Accessibility|
 |6|Sept. 28|Lab: Work on creative brief|
-|Week 6|Sept. 30|Lecture: Intro to Prototyping|
+|6|Sept. 30|Lecture: Intro to Prototyping|
 |7|Oct. 5|Lecture: Mobile design best practices|
 |7|Oct. 7|Lab: Prototyping work day|
 |8|Oct. 12|Lecture: Storyboards|
