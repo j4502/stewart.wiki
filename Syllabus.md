@@ -1,20 +1,29 @@
 ## Welcome to J4502!
 
+I'm glad to have each of you in the class. This course will be very fast-paced and lectures will build on the previous ones. Because of this, it's crucial you ask for help if you get confused.
+
+My primary goal is to expose you to industry-standard expectations and give you a foundational design process to iterate upon. While this course does have technical instruction, you will not be expected to master web design in one semester. Instead, you will be expected to answer _why_ you're building something, _what_ problems it solves and _how_ to craft an effective solution.
+
+### Feedback
+
+Class participation is required in this course. You are **expected** to give constructive design feedback to your peers.
+
+
 ### Week 1
 
 **August 24**
 
-Introduction to course, review syllabus and go over course expectations.
+Lecture: Introduction to course, review syllabus and go over course expectations.
 
 **August 26**
 
-Begin web standards.
+Lecture: Web standards
 
 ### Week 2
 
 **August 31**
 
-Continue web standards.
+Lecture: Web standards
 
 **September 2**
 
@@ -26,11 +35,13 @@ No class for Labor Day Holiday. Enjoy it!
 
 **September 9**
 
-Introduce projects.
+Lecture: Introduce project options + grading rubric.
 
 ### Week 4
 
 **September 14**
+
+Lab: Meet your team!
 
 **September 16**
 
@@ -38,10 +49,17 @@ Introduce projects.
 
 **September 21**
 
+Lecture: User-centered design, who we build for and why.
+
 **September 23**
+
+Lecture: Accessibility
+Assignment: User testing
 
 ### Week 6
 **September 28**
+
+Lecture: Accessibility
 
 **September 30**
 
