@@ -2,7 +2,10 @@
 
 I'm glad to have each of you in the class. This course will be very fast-paced and lectures will build on the previous ones. Because of this, it's crucial you ask for help if you get confused.
 
-My primary goal is to expose you to industry-standard expectations and give you a foundational design process to iterate upon. While this course does have technical instruction, you will not be expected to master web design in one semester. Instead, you will be expected to answer _why_ you're building something, _what_ problems it solves and _how_ to craft an effective solution.
+My primary goal is to expose you to industry-standard expectations and give you a foundational design process to iterate upon. While this course does have technical instruction, you will not be expected to master web design in one semester. Instead, you will be expected to answer:
+* _why_ you're building something
+* _what_ problems it solves
+* _how_ to craft an effective solution
 
 ### Feedback
 
@@ -10,7 +13,7 @@ Class participation is required in this course. You are **expected** to give con
 
 ***
 
-| Week | Date  | Topic|
+| Week |Date             |Topic|
 |------|-----------------|-----------------------------------------------------------|
 |1|Aug. 24|Lecture: Intro to course, review syllabus and go over course expectations.|
 |1|Aug. 26|Lecture: Web standards|
