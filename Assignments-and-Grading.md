@@ -1,3 +1,37 @@
+**Blogging Overview**
+
+Beginning the second week of class, you’ll each post a critique of a multimedia project or site. Sometimes I’ll give you a prompt, and sometimes you’ll be on your own.
+
+Good critiques go beyond “I like this” or “this doesn’t work” and goes into specifics, reasons, research and educated observations. My goal is for the sophistication of our critiques and comments to increase along with our knowledge and experience. You’ll learn to think critically about interface decisions, overall web design and usability. You’ll learn how techniques from sound to motion design can enhance a project and when they can detract.
+
+Each critique should include a link to the site you’re critiquing (or more than one, if you want to reference different parts), along with a screenshot for easy reference. They don’t have to be long, but they do have to say something substantive. Please file your critiques in the proper category for each blog post (Category One is for the first assignment, etc.) 
+
+You'll blog every other week, with the exception of your first blog post. Everyone's first blog post is due by noon Thursday, Sept. 3. After that, you'll blog every other week, according to your group assignment. 
+
+Everyone is required to comment on a classmate's post every other Friday at noon. You comment on the weeks you aren’t blogging. 
+
+Group A:
+
+Last names A-H
+
+Blogging Sept. 3, Sept. 10, Sept. 24, etc.
+
+Due Thursdays by noon
+
+Group B:
+
+Last names I-Z
+
+Blogging Sept. 3, Sept. 17, Oct. 1, etc.
+
+Due Thursdays by noon
+
+Comments:
+Due Friday by noon on weeks you don't blog
+Our class blog is: https://jmultimediafall2015.wordpress.com
+
+---
+
 **Usability Assignment**
 
 Due TBA at class time 
@@ -41,9 +75,8 @@ This includes:
 5. A report, in the form of a letter to be given to the organization, written conversationally and in a way that will not provoke defensiveness. Make it clear you didn't choose their site because it had problems, but because ___________ (whatever made you choose it). Summarize what you asked users to do and what you found. Use screenshots to illustrate your points. **25 POINTS**
  
 You'll hand in a printed copy at the beginning of class on TBA, and then present your findings in class. 
- 
------
 
 **125 points total**
  
 **Note: Assignments not turned in by deadline will drop a letter grade for each day late.**
+
