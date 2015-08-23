@@ -10,7 +10,7 @@ You'll blog every other week, with the exception of your first blog post. Everyo
 
 Everyone is required to comment on a classmate's post every other Friday at noon. You comment on the weeks you aren’t blogging. 
 
-Group A:
+**Group A:**
 
 Last names A-H
 
@@ -18,7 +18,7 @@ Blogging Sept. 3, Sept. 10, Sept. 24, etc.
 
 Due Thursdays by noon
 
-Group B:
+**Group B:**
 
 Last names I-Z
 
@@ -26,7 +26,7 @@ Blogging Sept. 3, Sept. 17, Oct. 1, etc.
 
 Due Thursdays by noon
 
-Comments:
+**Comments:**
 Due Friday by noon on weeks you don't blog
 Our class blog is: https://jmultimediafall2015.wordpress.com
 
