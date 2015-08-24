@@ -81,8 +81,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Group evaluations|80|0.5%|
 |Class participation and attendance|200|13%|
 |Final project|500|33%|
-
-**Total points available:** 1,500
+|Total points available|1,500|100%|
 
 #### Attendance
 Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside).
