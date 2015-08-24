@@ -20,7 +20,7 @@ Class participation is required in this course. You are **expected** to give con
 |2|Aug. 31|Lecture: Web standards|
 |2|Sept. 2|Lecture: Web standards|
 |3|Sept. 7|No class. (Labor Day Holiday) Enjoy it! :fallen_leaf:|
-|3|Sept. 9|Lecture: Introduce project options + grading rubric.|
+|3|Sept. 9|Lecture: Introduce semester project options + grading rubric.|
 |4|Sept. 14|Lecture: User-centered design, who we build for and why. (Teams assigned)|
 |4|Sept. 16|Lecture: UCD Part 2|
 |5|Sept. 21|TBD|
@@ -52,18 +52,18 @@ Class participation is required in this course. You are **expected** to give con
 
 ### Milestones and due dates
 
-**September 23**
-
-Assignment due: User testing favorite website
-
-**September 30**
-
-Assignment due: Creative brief
-
-**October 12**
-
-Assignment: Sketches due EOD 
-
-**October 26**
-
-Assignment: index.html due
+|--Date--|Assignment Due by 11:59 p.m. (Central)|
+|--------|--------------------------------------|
+|Aug. 26|Slack and Github|
+|Sept. 16|Met with group and created #Group-Channel|
+|Sept. 23|User testing favorite website|
+|Sept. 30|Creative brief|
+|Oct. 12|Sketches|
+|Oct. 19|Prototypes|
+|Oct. 26|index.html with body copy|
+|Oct. 2|Second page|
+|Nov. 9|Basic styling (grid, typography)|
+|Nov. 16|Basic styling (colors, links)|
+|Nov. 29|Basic styling (theme)|
+|Nov. 30|Presentations (first draft)|
+|Dec. 2|Presentations (first draft)|
