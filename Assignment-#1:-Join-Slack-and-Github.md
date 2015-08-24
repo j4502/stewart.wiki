@@ -1,6 +1,9 @@
 ## Overview
 This will be the easiest 20 points of the semester. Slack, Github and Atom are industry tools that we will be using in this course.
 
+### Due Date
+This will be due by 11:59 p.m. on Wednesday, August 26. If you get stuck at any part, please reach out.
+
 ### Part 1: Github
 
 1. Make a [Github](https://github.com/join) account\*
@@ -8,6 +11,8 @@ This will be the easiest 20 points of the semester. Slack, Github and Atom are i
 3. Download [Github Desktop](https://desktop.github.com)
 
 \**Already have a Github account? Awesome. No need to make another one, just use the one you already have.*
+
+Be sure to choose a username that won't embarrass you in 5 years. Should you choose to go into design / development, you'll probably build upon this account.
 
 ### Part 2: Slack
 
