@@ -1,5 +1,7 @@
 ## Welcome to J4502 (Monday/Wednesday)!
 
+Keynote: http://cl.ly/1f320p3L1L3S
+
 I'm glad to have each of you in the class. This course will be very fast-paced and lectures will build on the previous ones. Because of this, it's crucial you ask for help if you get confused.
 
 My primary goal is to expose you to industry-standard expectations and give you a foundational design process to build upon. While this course does have technical instruction, you will not be expected to master web design in one semester. Instead, you will be expected to answer:
