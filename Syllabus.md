@@ -72,14 +72,22 @@ Class participation is **required** in this course. You are expected to give **c
 |Nov. 30|Critiques (first class)|40|
 |Dec. 2|Critiques (second class)|n/a|
 
+### Grade breakdown
+
 |Task|Points|% of Grade|
 |--------|--------------------------------------|------|
 |Assignments|660|44%|
 |Feedback check-in|60|0.4%|
-|Group Evaluations|80|0.5%|
+|Group evaluations|80|0.5%|
 |Class participation and attendance|200|13%|
-|Final|500|33%|
+|Final project|500|33%|
 
-Total points available: 1,500
+**Total points available:** 1,500
 
-Note: attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside).
+### Attendance
+Attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside).
+
+Note: the final is a huge part of your grade. If you do well on the assignments leading up to it, you will most likely do well in this course.
+
+#### Extra credit
+This course will have two, small extra credit assignments. I'm still determining what that will be. I'll keep you posted and will notify the entire class when it's decided.
