@@ -54,20 +54,32 @@ Class participation is **required** in this course. You are expected to give **c
 
 ### Milestones and due dates
 
-|--Date--|Assignment Due by 11:59 p.m. (Central)|
-|--------|--------------------------------------|
-|Aug. 26|Slack and Github|
-|Sept. 9|User testing|
-|Sept. 21|Met with group and created #Group-Channel|
-|Sept. 30|Creative brief|
-|Oct. 7|Sketches (roughs)|
-|Oct. 12|Sketches (finals)|
-|Oct. 19|Storyboards (roughs)|
-|Oct. 21|Storyboards (finals)|
-|Oct. 26|index.html with body copy|
-|Nov. 2|Second page|
-|Nov. 9|Basic styling (grid, typography)|
-|Nov. 16|Basic styling (colors, links)|
-|Nov. 29|Basic styling (theme)|
-|Nov. 30|Presentations (first draft)|
-|Dec. 2|Presentations (first draft)|
+|--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
+|--------|--------------------------------------|------|
+|Aug. 26|Slack and Github|20|
+|Sept. 9|User testing|40|
+|Sept. 21|Met with group and created #Group-Channel|20|
+|Sept. 30|Creative brief|100|
+|Oct. 7|Sketches (roughs)|20|
+|Oct. 12|Sketches (finals)|40|
+|Oct. 19|Storyboards (roughs)|20|
+|Oct. 21|Storyboards (finals)|100|
+|Oct. 26|index.html with body copy|40|
+|Nov. 2|Second page|100|
+|Nov. 9|Basic styling (grid, typography)|40|
+|Nov. 16|Basic styling (colors, links)|20|
+|Nov. 29|Basic styling (theme)|40|
+|Nov. 30|Critiques (first class)|40|
+|Dec. 2|Critiques (second class)|n/a|
+
+|Task|Points|% of Grade|
+|--------|--------------------------------------|------|
+|Assignments|660|44%|
+|Feedback check-in|60|0.4%|
+|Group Evaluations|80|0.5%|
+|Class participation and attendance|200|13%|
+|Final|500|33%|
+
+Total points available: 1,500
+
+Note: attendance is required. You are allowed to miss 2 class periods before it starts affecting your grade. But be warned, I will *not* take time to re-explain course material outside of class (legitimate excuses aside).
