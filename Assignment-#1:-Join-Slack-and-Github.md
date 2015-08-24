@@ -12,16 +12,17 @@ This will be the easiest 20 points of the semester. Slack, Github and Atom are i
 ### Part 2: Slack
 
 1. Check your student email
-2. Find email invite: "Emily has invited you to join J4502 Slack!"
-3. Make an account
-4. If you have a Mac, I highly recommend [downloading](https://slack.com/apps) their Mac App.
-5. Make sure to fill out your first and last name.
-6. Add a profile picture
-7. Introduce yourself on the #hello-world channel:
-- Where you're from
-- What you're studying
-- What you hope to get out of this course
-- If you could automate one thing in your life, what would you choose?
+1. Find email invite: "Emily has invited you to join J4502 Slack!"
+1. Make an account
+1. If you have a Mac, I highly recommend [downloading](https://slack.com/apps) their Mac App.
+1. Make sure to fill out your first and last name.
+1. Add a profile picture
+1. Introduce yourself on the #hello-world channel:
+
+* Where you're from
+* What you're studying
+* What you hope to get out of this course
+* If you could automate one thing in your life, what would you choose?
 
 ### Part 3: Atom
 
