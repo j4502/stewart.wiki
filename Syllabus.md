@@ -11,7 +11,7 @@ My primary goal is to expose you to industry-standard expectations and give you 
 
 ### Feedback
 
-Class participation is required in this course. You are **expected** to give constructive design feedback to your peers.
+Class participation is **required** in this course. You are expected to give **constructive** design feedback to your peers.
 
 ### Course schedule
 
@@ -26,11 +26,11 @@ Class participation is required in this course. You are **expected** to give con
 |4|Sept. 14|Introduce semester project options + grading rubric.|
 |4|Sept. 16|Lecture: Accessibility (Teams Assigned)|
 |5|Sept. 21|TBD|
-|5|Sept. 23|TBD|
-|6|Sept. 28|Lab: Work on creative brief|
-|6|Sept. 30|Lecture: Intro to Prototyping|
-|7|Oct. 5|Lecture: Mobile design best practices|
-|7|Oct. 7|Lab: Prototyping work day|
+|5|Sept. 23|Lab: Work on creative brief|
+|6|Sept. 28|Lecture: Intro to Prototyping|
+|6|Sept. 30|Lecture: Mobile design best practices|
+|7|Oct. 5|Lab: Prototyping work day|
+|7|Oct. 7|Lab: Prototyping critiques|
 |8|Oct. 12|Lecture: Storyboards|
 |8|Oct. 14|Lab: Storyboards work day|
 |9|Oct. 19|Lecture: Web Standards|
@@ -60,10 +60,12 @@ Class participation is required in this course. You are **expected** to give con
 |Sept. 9|User testing|
 |Sept. 21|Met with group and created #Group-Channel|
 |Sept. 30|Creative brief|
-|Oct. 12|Sketches|
-|Oct. 19|Prototypes|
+|Oct. 7|Sketches (roughs)|
+|Oct. 12|Sketches (finals)|
+|Oct. 19|Storyboards (roughs)|
+|Oct. 21|Storyboards (finals)|
 |Oct. 26|index.html with body copy|
-|Oct. 2|Second page|
+|Nov. 2|Second page|
 |Nov. 9|Basic styling (grid, typography)|
 |Nov. 16|Basic styling (colors, links)|
 |Nov. 29|Basic styling (theme)|
