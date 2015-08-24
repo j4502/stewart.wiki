@@ -18,22 +18,22 @@ Class participation is required in this course. You are **expected** to give con
 |Week|--Date--|Topic|
 |---|---|---|
 |1|Aug. 24|Lecture: Intro to course, review syllabus and go over course expectations.|
-|1|Aug. 26|Lecture: Web standards|
-|2|Aug. 31|Lecture: Web standards|
-|2|Sept. 2|Lecture: Web standards|
+|1|Aug. 26|Lecture: Websites 101|
+|2|Aug. 31|Lecture: User-centered design, who we build for and why.|
+|2|Sept. 2|Lecture: UCD Part 2|
 |3|Sept. 7|No class. (Labor Day Holiday) Enjoy it! :fallen_leaf:|
-|3|Sept. 9|Lecture: Introduce semester project options + grading rubric.|
-|4|Sept. 14|Lecture: User-centered design, who we build for and why. (Teams assigned)|
-|4|Sept. 16|Lecture: UCD Part 2|
+|3|Sept. 9|Lab: Usability assignment|
+|4|Sept. 14|Introduce semester project options + grading rubric.|
+|4|Sept. 16|Lecture: Accessibility (Teams Assigned)|
 |5|Sept. 21|TBD|
-|5|Sept. 23|Lecture: Accessibility|
+|5|Sept. 23|TBD|
 |6|Sept. 28|Lab: Work on creative brief|
 |6|Sept. 30|Lecture: Intro to Prototyping|
 |7|Oct. 5|Lecture: Mobile design best practices|
 |7|Oct. 7|Lab: Prototyping work day|
 |8|Oct. 12|Lecture: Storyboards|
 |8|Oct. 14|Lab: Storyboards work day|
-|9|Oct. 19|Lecture: Website Basics: Structure|
+|9|Oct. 19|Lecture: Web Standards|
 |9|Oct. 21|Lecture: Website Basics: Structure|
 |10|Oct. 26|Lecture: Website Basics: Navigation|
 |10|Oct. 28|Lecture: Intro to CSS|
@@ -57,8 +57,8 @@ Class participation is required in this course. You are **expected** to give con
 |--Date--|Assignment Due by 11:59 p.m. (Central)|
 |--------|--------------------------------------|
 |Aug. 26|Slack and Github|
-|Sept. 16|Met with group and created #Group-Channel|
-|Sept. 23|User testing favorite website|
+|Sept. 9|User testing|
+|Sept. 21|Met with group and created #Group-Channel|
 |Sept. 30|Creative brief|
 |Oct. 12|Sketches|
 |Oct. 19|Prototypes|
