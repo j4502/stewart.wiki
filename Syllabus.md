@@ -1,4 +1,4 @@
-## Welcome to J4502!
+## Welcome to J4502 (Monday/Wednesday)!
 
 I'm glad to have each of you in the class. This course will be very fast-paced and lectures will build on the previous ones. Because of this, it's crucial you ask for help if you get confused.
 
