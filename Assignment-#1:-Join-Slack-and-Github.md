@@ -28,7 +28,12 @@ Be sure to choose a username that won't embarrass you in 5 years. Should you cho
 * What you're studying
 * What you hope to get out of this course
 * If you could automate one thing in your life, what would you choose?
+* Github username
 
 ### Part 3: Atom
 
 1. Download [Atom](https://atom.io)
+
+### Part 4: Accept invite to J4502 Organization
+
+Once you've sent me your Github username, I'll add you to the this Organization. You'll receive an email notification. Once you've joined, I'll be able to give you credit for this assignment. :+1:
