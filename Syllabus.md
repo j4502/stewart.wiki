@@ -13,6 +13,8 @@ My primary goal is to expose you to industry-standard expectations and give you 
 
 Class participation is required in this course. You are **expected** to give constructive design feedback to your peers.
 
+### Course schedule
+
 |Week|--Date--|Topic|
 |---|---|---|
 |1|Aug. 24|Lecture: Intro to course, review syllabus and go over course expectations.|
