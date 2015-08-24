@@ -1,14 +1,16 @@
 ## Overview
 This will be the easiest 20 points of the semester. Slack, Github and Atom are industry tools that we will be using in this course.
 
-**Part 1: Github**
-1. Make a Github account\*
-2. Watch this repository
+### Part 1: Github
+
+1. Make a [Github](https://github.com/join) account\*
+2. [Watch](http://cl.ly/image/0g2C0d0z2B0T) this repository
 3. Download [Github Desktop](https://desktop.github.com)
 
-\**If you already have a Github account, that's awesome. No need to make another one, just use that one.*
+\**Already have a Github account? Awesome. No need to make another one, just use the one you already have.*
 
-**Part 2: Slack**
+### Part 2: Slack
+
 1. Check your student email
 2. Find email invite: "Emily has invited you to join J4502 Slack!"
 3. Make an account
@@ -19,7 +21,8 @@ This will be the easiest 20 points of the semester. Slack, Github and Atom are i
 - Where you're from
 - What you're studying
 - What you hope to get out of this course
-- If you could automate one thing in your life, what would that be?
+- If you could automate one thing in your life, what would you choose?
 
-**Part 3: Atom**
+### Part 3: Atom
+
 1. Download [Atom](https://atom.io)
