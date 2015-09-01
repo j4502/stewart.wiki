@@ -9,7 +9,7 @@ This assignment will demonstrate your ability to identify poor user experiences 
 
 Throughout the semester, you'll be developing these skills. Applying this mentality will help you find weak points in your work (so you can be a better designer).
 
-** Due date **
+**Due date**
 This is due by 3:30 p.m. on Wednesday, Sept. 2, 2015.
 
 #### Part 1: Real world example
