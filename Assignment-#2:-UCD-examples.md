@@ -9,6 +9,9 @@ This assignment will demonstrate your ability to identify poor user experiences 
 
 Throughout the semester, you'll be developing these skills. Applying this mentality will help you find weak points in your work (so you can be a better designer).
 
+** Due date **
+This is due by 3:30 p.m. on Wednesday, Sept. 2, 2015.
+
 #### Part 1: Real world example
 
 Take a photo or video of a terrible UX in the physical world. _Example: Trying to pay for parking on [this](http://cl.ly/image/1Q3H0M370t2z) machine._
