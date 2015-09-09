@@ -59,7 +59,8 @@ Class participation is **required** in this course. You are expected to give **c
 |--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
 |Aug. 26|Slack and Github|20|
-|Sept. 9|User testing|40|
+|Sept. 9|UX|20|
+|Sept. 9|User testing|20|
 |Sept. 21|Met with group and created #Group-Channel|20|
 |Sept. 30|Creative brief|100|
 |Oct. 7|Sketches (roughs)|20|
