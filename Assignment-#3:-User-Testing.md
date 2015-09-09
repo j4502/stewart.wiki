@@ -34,9 +34,16 @@ Once you've written your test plan, DM the plan to me on Slack. I'll send you fe
 
 _Why approval? You'll notice feedback is incorporated into every assignment. Having someone else proofread the test plan can catch typos and unclear tasks._
 
-### Part 4: Summarize your findings
+### Part 4: Run your user tests
+Details coming soon.
+
+### Part 5: Summarize your findings
 Reflect on what you've learned from the videos and address these questions.
 - What works about the site?
 - What doesn't work on the site?
 - How would you speculate fixing the problem(s)?
 - Did anything surprise you?
+
+Send this summary + the links to the user testing videos to me via DM on Slack.
+
+If you have any questions at all, feel free to ask. :+1: 
