@@ -35,7 +35,7 @@ Once you've written your test plan, DM the plan to me on Slack. I'll send you fe
 _Why approval? You'll notice feedback is incorporated into every assignment. Having someone else proofread the test plan can catch typos and unclear tasks._
 
 ### Part 4: Run your user tests
-Details coming soon.
+See details in the Slack Private Group: Stewart-Section.
 
 ### Part 5: Summarize your findings
 Reflect on what you've learned from the videos and address these questions.
