@@ -6,7 +6,7 @@ Throughout the semester, you'll be developing these skills. Applying this mental
 
 ### Due date
 
-This is due by 3:30 p.m. on Monday, Sept. 14, 2015.
+This is due by 3:30 p.m. on Tuesday, Sept. 15, 2015.
 
 
 ### Part 1: Pick a website
