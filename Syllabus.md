@@ -60,7 +60,7 @@ Class participation is **required** in this course. You are expected to give **c
 |--------|--------------------------------------|------|
 |Aug. 26|Slack and Github|20|
 |Sept. 9|UX|20|
-|Sept. 14|User testing|20|
+|Sept. 15|User testing|20|
 |Sept. 21|Met with group and created #Group-Channel|20|
 |Sept. 30|Creative brief|100|
 |Oct. 7|Sketches (roughs)|20|
