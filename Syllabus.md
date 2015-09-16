@@ -25,9 +25,9 @@ Class participation is **required** in this course. You are expected to give **c
 |2|Sept. 2|Lecture: UCD Part 2|
 |3|Sept. 7|No class. (Labor Day Holiday) Enjoy it! :fallen_leaf:|
 |3|Sept. 9|Lab: Usability assignment|
-|4|Sept. 14|Introduce semester project options + grading rubric.|
-|4|Sept. 16|Lecture: Accessibility (Teams Assigned)|
-|5|Sept. 21|TBD|
+|4|Sept. 14|Lab: Usability assignment|
+|4|Sept. 16|Introduce semester project options + expectations.|
+|5|Sept. 21|Lecture: Accessibility (Teams Assigned)|
 |5|Sept. 23|Lab: Work on creative brief|
 |6|Sept. 28|Lecture: Intro to Prototyping|
 |6|Sept. 30|Lecture: Mobile design best practices|
@@ -61,7 +61,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Aug. 26|Slack and Github|20|
 |Sept. 9|UX|20|
 |Sept. 15|User testing|20|
-|Sept. 21|Met with group and created #Group-Channel|20|
+|Sept. 25|Met with group and created #Group-Channel|20|
 |Sept. 30|Creative brief|100|
 |Oct. 7|Sketches (roughs)|20|
 |Oct. 12|Sketches (finals)|40|
