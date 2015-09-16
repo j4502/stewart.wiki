@@ -24,7 +24,7 @@ Take a concept and translate it into a fluid, easy-to-use and beautiful experien
 
 |Project|Publication|Description|Example Ideas|
 |------------------|-----------|---------------|------|
-|True/False Film Festival|Vox|Create a feature section for the 2015 T/F.|Film schedule page, director background, map to film locations.|
+|True/False Film Festival|Vox|Create a feature section for the 2016 T/F.|Film schedule page, director background, map to film locations.|
 |2016 Presidential Elections|Missourian|Create a feature section for the upcoming Presidential Election.|Page for comparing candidates, a quiz to see which politician you align with, interactive map|
 |Editor / Staff Hub|Missourian|Create a place where people can learn more about Missourian staff and submit questions/story ideas.|Redesign the bio page, sort/filter by beat, see index of submitted questions.|
 |My Life, My Town|Missourian (possibly KBIA)|Create a site that showcases the multimedia documentaries of young people living in rural Missouri towns.|Topic / filtering, archive pages, photo gallery|
