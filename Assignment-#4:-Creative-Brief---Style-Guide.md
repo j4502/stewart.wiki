@@ -12,11 +12,11 @@ This assignment is due by 11:59 p.m. on October 1, 2015.
 - Mention @robweir and @emily 
 - We will :+1: it to let you know we've seen it
 
-Feel free to *customize* this to your project needs. We are grading you on the extent that your team has thought through design decisions and has a plan to implement. We are _not_ grading you on using a cookie cutter template.
+Feel free to **customize** this to your project needs. We are grading you on the extent that your team has thought through design decisions and has a plan to implement. We are _not_ grading you on using a cookie cutter template.
 
-This should *not* include mockups or layout sketches (that's a separate assignment).
+This should **not** include mockups or layout sketches (that's a separate assignment).
 
-A substantial *creative brief* covers things like:
+A substantial **creative brief** covers things like:
 
 - target audience
 - tone 
@@ -24,7 +24,7 @@ A substantial *creative brief* covers things like:
 - design direction
 - design personas
 
-A great *style guide* covers design specifics: 
+A great **style guide** covers design specifics: 
 
 - typography
 - color palette
@@ -40,14 +40,15 @@ A great *style guide* covers design specifics:
 Our primary target audience are females who range from lightly active to very active. Their workout activities include yoga and running. We will be heavily targeting 25-40 year olds.
 
 ### Color Palettes
+_Note: you'll want to include swatches for these._
 
-*Primary:*
+**Primary:**
 
 1. Cadmium Red, #EA061D
 2. White, #FFFFFF
 3. Black, #000000
 
-*Secondary:*
+**Secondary:**
 
 1. Cararra, #F1EEE9
 2. Firefly, #122937
@@ -60,15 +61,17 @@ Our primary target audience are females who range from lightly active to very ac
 - Longevity
 - Modern
 
-*Headline/Display*
+**Headline/Display: Knockout**
+
 For headlines, we will use [Knockout](http://www.typography.com/fonts/knockout/overview/). We believe this conveys strength and confidence and is legible at large sizes.
 
-*Body/Text*
+**Body/Text: Verlag**
+
 For body copy, we will use [Verlag](http://www.typography.com/fonts/verlag/overview/). We believe this is approachable, friendly and encouraging.
 
 ### Assets
 
-*Things not to convey:*
+**Things not to convey:**
 
 - Dated
 - Lazy
@@ -77,7 +80,7 @@ For body copy, we will use [Verlag](http://www.typography.com/fonts/verlag/overv
 
 ### Product Market Fit
 
-*Primary Competitors*
+**Primary Competitors**
 
 - Nike
 - Athleta (Gap)
