@@ -1,6 +1,6 @@
 ## Great Style Guides or Brand Guidelines
 
-- [Yelp](www.yelp.com/styleguide)
+- [Yelp](https://www.yelp.com/styleguide)
 - [Heroku](https://www.lightningdesignsystem.com/)
 - [Github](http://primercss.io/colors/)
 - [Apple HIG](https://developer.apple.com/library/ios/documentation/UserExperience/Conceptual/MobileHIG/)
