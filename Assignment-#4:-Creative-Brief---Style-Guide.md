@@ -70,8 +70,9 @@ For headlines, we will use [Knockout](http://www.typography.com/fonts/knockout/o
 For body copy, we will use [Verlag](http://www.typography.com/fonts/verlag/overview/). We believe this is approachable, friendly and encouraging.
 
 ### Assets
+We will primarily use photos in design collateral. We will use design icons with a 1pt stroke. We will rarely use illustrations.
 
-**Things not to convey:**
+**Qualities to not convey:**
 
 - Dated
 - Lazy
