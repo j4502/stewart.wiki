@@ -34,6 +34,9 @@ A great **style guide** covers design specifics:
 - illustration style
 - logo (probably not needed in this project)
 
+
+We've added an on-going [list]https://github.com/j4502/stewart/wiki/Creative-Brief-&-Style-Guide-Resources) of resources / examples.
+
 ***
 
 ## Example Creative Brief for LuluLemon (fictional)
