@@ -26,9 +26,9 @@ Class participation is **required** in this course. You are expected to give **c
 |3|Sept. 7|No class. (Labor Day Holiday) Enjoy it! :fallen_leaf:|
 |3|Sept. 9|Lab: Usability assignment|
 |4|Sept. 14|Lab: Usability assignment|
-|4|Sept. 16|Introduce semester project options + expectations.|
-|5|Sept. 21|Lecture: Accessibility (Teams Assigned)|
-|5|Sept. 23|Lab: Work on creative brief|
+|4|Sept. 16|Lab: User testing assignment|
+|5|Sept. 21|Introduce semester project options + expectations.|
+|5|Sept. 23|No class. Work on creative brief.|
 |6|Sept. 28|Lecture: Intro to Prototyping|
 |6|Sept. 30|Lecture: Mobile design best practices|
 |7|Oct. 5|Lab: Prototyping work day|
