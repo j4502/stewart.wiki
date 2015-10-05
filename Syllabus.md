@@ -63,7 +63,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Sept. 15|User testing|20|
 |Sept. 25|Met with group and created #Group-Channel|20|
 |Oct. 1|Creative brief|100|
-|Oct. 7|Sketches (roughs)|20|
+|Oct. 8|Navigation/Information Hierarchy|20|
 |Oct. 12|Sketches (finals)|40|
 |Oct. 19|Storyboards (roughs)|20|
 |Oct. 21|Storyboards (finals)|100|
