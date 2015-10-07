@@ -10,7 +10,7 @@ For this assignment, you'll need to flesh out the  flow and information architec
 
 Use the program of your choice (_e.g., Acrobat, Evernote or Preview_) to annotate the PDF with Sticky Notes. The annotations should highlight your team’s thought process.
 
-Comment on things that worked/didn’t work for each iteration For example: _"We showed a few outsiders and they didn’t think it made sense to label the About Page “history”._ Describe how you arrived at the final choice.
+Comment on things that worked/didn’t work for each iteration. For example: _"We showed a few outsiders and they didn’t think it made sense to label the About Page “history”._ Describe how you arrived at the final choice.
 
 These are **not** layout wireframes.
 
