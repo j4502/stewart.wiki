@@ -1,5 +1,3 @@
-## Site Flow and Information Architecture
-
 For this assignment, you'll need to flesh out the  flow and information architecture for the project that you're working on. You should create for this assignment: 
 
 ### Step 1: Preliminary sketches of site structure
