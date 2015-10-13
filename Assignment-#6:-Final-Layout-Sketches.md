@@ -16,8 +16,6 @@ This will be more refined than your sketches. Create a map using whatever works 
 
 Export/save the final form in a PDF.
 
-This should look something like [this](http://www.accrinet.com/clientuploads/sitemap_example.png). 
-
 These will be [layout wireframes](http://webdesign.tutsplus.com/articles/a-beginners-guide-to-wireframing--webdesign-7399).
 
 ### Step 3: Combine these into a SINGLE PDF
