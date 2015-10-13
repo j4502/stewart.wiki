@@ -16,7 +16,7 @@ This will be more refined than your sketches. Create a map using whatever works 
 
 Export/save the final form in a PDF.
 
-These will be [layout wireframes](http://webdesign.tutsplus.com/articles/a-beginners-guide-to-wireframing--webdesign-7399).
+These will not be layout wireframes, but will include your entire site map and the flow of how people get from one place to another. 
 
 ### Step 3: Combine these into a SINGLE PDF
 Combine all of these into a single PDF (make sure you don’t lose your annotations).
