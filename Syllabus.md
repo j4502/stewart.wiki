@@ -66,7 +66,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Oct. 09|Information Hierarchy|20|
 |Oct. 16|Layout Sketches (finals)|40|
 |Oct. 19|Storyboards (roughs)|20|
-|Oct. 22|Storyboards (finals)|100|
+|Oct. 23|Storyboards (finals)|100|
 |Oct. 26|index.html with body copy|40|
 |Nov. 2|Second page|100|
 |Nov. 9|Basic styling (grid, typography)|40|
