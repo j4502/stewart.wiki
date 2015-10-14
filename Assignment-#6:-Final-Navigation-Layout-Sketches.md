@@ -1,6 +1,6 @@
 For this assignment, you'll need to flesh out the  flow and information architecture for the project that you're working on. You should create for this assignment: 
 
-### Step 1: Naivgation Layout Sketches (Finalized)
+### Step 1: Navigation Layout Sketches (Finalized)
 
 You've had feedback on your creative briefs, and now you can take that and choose how your site will work (the navigation and the links between pages -- make this a final version). 
 - Then, scan/take a photo of them. 
