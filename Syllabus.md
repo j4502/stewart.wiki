@@ -58,7 +58,7 @@ Class participation is **required** in this course. You are expected to give **c
 
 |--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
-|Aug. 26|Slack and Github|20|
+|Aug. 26|[Slack and Github](https://github.com/j4502/stewart/wiki/Assignment-%231:-Join-Slack-and-Github)|20|
 |Sept. 9|UX|20|
 |Sept. 15|User testing|20|
 |Sept. 25|Met with group and created #Group-Channel|20|
