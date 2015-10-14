@@ -32,3 +32,8 @@ Upload your final PDF to Slack. @emily and @rob to make sure we give you the :+1
 **Due:** 11:59 p.m. Friday, Oct. 16
 
 **Points possible:** 40
+
+***
+
+*Resources*
+- [Mobile Nav Examples](https://vimeo.com/142422402)
