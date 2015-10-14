@@ -6,7 +6,7 @@ These sketches will be for the smallest size (mobile).
 
 ***
 
-#### Step 1: Idea purging + sketches
+#### Step 1: Idea purging + preliminary sketches
 For every template/view, you'll sketch out (using pencil + paper) wireframes. A minimum of 5 sketches per view is expected, but sketching out more will result in a better end product. 
 
 Even if you think an idea will not work, sketch it. Don't worry if they are sloppy or look like stick figures. The goal is to sketch as many ideas as you can and get them out onto paper. 
@@ -15,7 +15,7 @@ Here's an [example](https://www.evernote.com/shard/s463/sh/fbb994ac-b1a3-44ad-be
 
 ***
 
-#### Step #2: Choose a final sketch for each view. 
+#### Step #2: Choose a final sketch for each view
 Reflect on what ideas you came up with. Ask yourself what works and what doesn't for each view. When you've decided on a final layout for each view, sketch them again. Combine them into one section.
 
 ***
