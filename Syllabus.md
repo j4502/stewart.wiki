@@ -59,13 +59,13 @@ Class participation is **required** in this course. You are expected to give **c
 |--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
 |Aug. 26|[Slack and Github](https://github.com/j4502/stewart/wiki/Assignment-%231:-Join-Slack-and-Github)|20|
-|Sept. 9|UX|20|
-|Sept. 15|User testing|20|
+|Sept. 9|[UX](https://github.com/j4502/stewart/wiki/Assignment-%232:-UCD-examples)|20|
+|Sept. 15|[User testing](https://github.com/j4502/stewart/wiki/Assignment-%233:-User-Testing)|20|
 |Sept. 25|Met with group and created #Group-Channel|20|
-|Oct. 1|Creative brief|100|
-|Oct. 09|Information Hierarchy|20|
-|Oct. 16|Layout Sketches (finals)|40|
-|Oct. 19|Storyboards (roughs)|20|
+|Oct. 1|[Creative brief](https://github.com/j4502/stewart/wiki/Assignment-%234:-Creative-Brief-and-Style-Guide)|100|
+|Oct. 09|[Information Hierarchy](https://github.com/j4502/stewart/wiki/Assignment-%235:-Site-Flow-&-Information-Architecture)|20|
+|Oct. 16|[Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
+|Oct. 19|[Storyboards](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs) (roughs)|20|
 |Oct. 23|Storyboards (finals)|100|
 |Oct. 26|index.html with body copy|40|
 |Nov. 2|Second page|100|
