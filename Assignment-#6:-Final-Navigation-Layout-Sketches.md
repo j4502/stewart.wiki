@@ -46,6 +46,8 @@ You'll be expected to sketch many different options, choose the final design and
 
 **Articles**
 - [Why and How to Avoid Hamburger Menus](https://lmjabreu.com/post/why-and-how-to-avoid-hamburger-menus/)
+_Focused on native app design, but still relevant to mobile web design._
+
 
 - [Navigating Mobile Hamburger Menus: Age Matters](http://www.catalystnyc.com/2015/02/navigating-mobile-hamburger-menu-anyone-get/)
 
