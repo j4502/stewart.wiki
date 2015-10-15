@@ -37,3 +37,17 @@ Upload your final PDF to Slack. @emily and @rob to make sure we give you the :+1
 
 **Resources**
 - [Mobile Nav Examples](https://vimeo.com/142422402)
+
+- [Mobile Nav Sketches](https://www.evernote.com/l/Ac8Ng_LnO7dJsZPthhql4B48D6sZVADv6PU)
+This is a rough example of what we're looking for. (_Except, it should look like you spent more than 20 minutes on it._) In this example, I tried to sketch (as quickly as possible) everything that came in my head, even if I knew it wouldn't work. I find that doing this helps get the idea out of my head and makes the design decisions more intentional.
+
+You'll be expected to sketch many different options, choose the final design and annotate these decisions. If you're stuck, look around at what [other sites](https://www.evernote.com/l/Ac8Av1R0JtlMrZrf90CmqYSdbN6hBXtxTLo) are doing (and not doing) well.
+
+**Articles**
+- [Why and How to Avoid Hamburger Menus](https://lmjabreu.com/post/why-and-how-to-avoid-hamburger-menus/)
+
+- [Navigating Mobile Hamburger Menus: Age Matters](http://www.catalystnyc.com/2015/02/navigating-mobile-hamburger-menu-anyone-get/)
+
+- [Kill the Hamburger Button](http://techcrunch.com/2014/05/24/before-the-hamburger-button-kills-you/)
+
+- [Responsive Nav Patterns](http://bradfrost.com/blog/web/responsive-nav-patterns/)
