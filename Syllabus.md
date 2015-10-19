@@ -35,7 +35,7 @@ Class participation is **required** in this course. You are expected to give **c
 |7|Oct. 7|Lab: Prototyping critiques|
 |8|Oct. 12|Lecture: Storyboards|
 |8|Oct. 14|Lab: Storyboards work day|
-|9|Oct. 19|Lecture: Web Standards|
+|9|Oct. 19|Lab: Sketches work day. Introduce A8|
 |9|Oct. 21|Lecture: Website Basics: Structure|
 |10|Oct. 26|Lecture: Website Basics: Navigation|
 |10|Oct. 28|Lecture: Intro to CSS|
