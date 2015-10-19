@@ -66,11 +66,11 @@ Class participation is **required** in this course. You are expected to give **c
 |Oct. 09|[Information Hierarchy](https://github.com/j4502/stewart/wiki/Assignment-%235:-Site-Flow-&-Information-Architecture)|20|
 |Oct. 16|[Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
 |Oct. 19|[Storyboards](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs) (roughs)|20|
-|Oct. 23|Storyboards (finals)|100|
-|Oct. 26|index.html with body copy|40|
-|Nov. 2|Second page|100|
-|Nov. 9|Basic styling (grid, typography)|40|
-|Nov. 16|Basic styling (colors, links)|40|
+|Oct. 23|[Storyboards/Mockups](https://github.com/j4502/stewart/wiki/Assignment-%238:-Final-Storyboards-(Mockups)) (finals)|100|
+|TBD|index.html with body copy|40|
+|TBD|Second page|100|
+|TBD|Basic styling (grid, typography)|40|
+|TBD|Basic styling (colors, links)|40|
 |Nov. 29|Basic styling (theme)|40|
 |Nov. 30|Critiques (first class)|40|
 |Dec. 2|Critiques (second class)|n/a|
