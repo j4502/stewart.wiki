@@ -91,3 +91,13 @@ Mention @emily and @rob to make sure we give you the :+1:
 **Due:** 11:59 p.m. Friday, Oct. 23
 
 **Points possible:** 100
+
+***
+
+### Resources
+
+**Mockup Templates**
+
+- http://www.designforfounders.com/shades/
+- http://underbelly.is/rambling/about-free-stuff/
+- http://bootflat.github.io/free-psd.html
