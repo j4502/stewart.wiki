@@ -36,14 +36,14 @@ Class participation is **required** in this course. You are expected to give **c
 |8|Oct. 12|Lecture: Storyboards|
 |8|Oct. 14|Lab: Storyboards work day|
 |9|Oct. 19|Lab: Sketches work day. Introduce A8|
-|9|Oct. 21|Lecture: Website Basics: Structure|
-|10|Oct. 26|Lecture: Website Basics: Navigation|
-|10|Oct. 28|Lecture: Intro to CSS|
-|11|Nov. 2|Lecture: CSS continued|
-|11|Nov. 4|Lecture: Debugging in the inspector|
-|12|Nov. 9|Lab: Styling|
+|9|Oct. 21|Lab: Mockup work day.|
+|10|Oct. 26|No class. Emily sick. :mask: |
+|10|Oct. 28|Lecture: Intro to website structure|
+|11|Nov. 2|Lecture: Intro to website navigation |
+|11|Nov. 4|Lecture: Intro to CSS|
+|12|Nov. 9|Lab: CSS continued|
 |12|Nov. 11|Lab: Styling|
-|13|Nov. 16|Lecture: TBD|
+|13|Nov. 16|Lab: Styling|
 |13|Nov. 18|Lecture: TBD|
 |14|Nov. 23|No class for Thanksgiving Break. Enjoy it! :poultry_leg:|
 |14|Nov. 25|No class for Thanksgiving Break. Enjoy it! :poultry_leg:|
