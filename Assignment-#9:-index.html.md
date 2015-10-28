@@ -1,6 +1,6 @@
 ### Assignment 9: index.html
 
-Finally, time to start writing basic HTML. Don't worry that your page is unstyled. We want to make sure we get the structure nailed down before we introduce CSS to the project. This assignment will also integrate Git. See [this overview](https://gist.github.com/emilypstewart/43dbe5e674346e897e3f) to learn more.
+Finally, time to start writing basic HTML. Don't worry that your page is unstyled. We want to make sure we get the structure nailed down before we introduce CSS to the project. This assignment will also integrate Git. See [this overview](https://github.com/j4502/stewart/wiki/Git-&-Github) to learn more.
 
 ***
 
