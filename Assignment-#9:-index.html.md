@@ -63,5 +63,6 @@ When you've pushed all your validated code (should be doing this from the get-go
 
 ***
 
-**Due date:** Sunday, November 1, 2015 by 11:59 p.m. (Yes, you'll get an extra hour with Daylight Savings).
+**Due date:** Sunday, November 1, 2015 by 11:59 p.m. (_Yes, you'll get an extra hour with Daylight Savings_).
+
 **Points available:** 40
