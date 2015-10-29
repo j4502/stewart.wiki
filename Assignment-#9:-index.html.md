@@ -44,7 +44,7 @@ Now, you'll add in the global elements that serve as the structure for all of yo
 - `<title>`
 - `<footer>`
 
-You should be pushing to Github frequently (_e.g., every major "save point"_). Overcommitting is much, much better than sporatic commits. Remember: this also serves as a way to see who is contributing and who is not pulling their weight.
+You should be pushing to Github frequently (_e.g., every major "save point"_). Overcommitting is much, much better than sporadic commits. Remember: this also serves as a way to see who is contributing and who is not pulling their weight.
 
 ***
 
