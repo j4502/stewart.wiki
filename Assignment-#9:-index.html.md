@@ -38,7 +38,7 @@ I usually make a `Sites` folder. If using the [Github App](http://cl.ly/image/1Q
 
 #### Step 6: Switch back to the develop branch & write the scaffolding
 
-Now, you'll add in the global elements that serve as the structure for all of your pages. For instance:
+Now, create a separate file (`index.html`) where you'll add in the global elements that serve as the structure for all of your pages. For instance:
 - `<head>`
 - `<body>`
 - `<title>`
