@@ -49,7 +49,7 @@ You should be pushing to Github frequently (_e.g., every major "save point"_). O
 ***
 
 #### Step 7: Break down content and chunk it into code
-Let the content guide your decisions on structure. Which parts will be a package? Is there a hero section? CTA? Illustration? You should have all content for the homepage (or primary view) in the source.
+Let the content guide your decisions on structure. Which parts will be a package? Is there a hero section? CTA? Illustration? You should have **all content for the homepag**e (or primary view) in the source.
 
 ***
 
