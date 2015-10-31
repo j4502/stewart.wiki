@@ -67,7 +67,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Oct. 16|[Layout Sketches](https://github.com/j4502/stewart/wiki/Assignment-%236:-Final-Navigation-Layout-Sketches) (finals)|40|
 |Oct. 19|[Storyboards](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs) (roughs)|20|
 |Oct. 23|[Storyboards/Mockups](https://github.com/j4502/stewart/wiki/Assignment-%238:-Final-Storyboards-(Mockups)) (finals)|100|
-|TBD|index.html with body copy|40|
+|Nov. 1|[index.html with body copy](https://github.com/j4502/stewart/wiki/Assignment-%239:-index.html)|40|
 |TBD|Second page|100|
 |TBD|Basic styling (grid, typography)|40|
 |TBD|Basic styling (colors, links)|40|
