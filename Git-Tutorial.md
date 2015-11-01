@@ -8,7 +8,11 @@ I know I have. These types of files tend to accrue when you want to keep track o
 
 Likewise, have you ever had a conversation like this? [conversation between people with merge overwrite] All your work just went down the drain because some moron was working on the same file as you.
 
-Git in its natural state is… a little scary. [screenshot of git log] Fortunately, the people at GitHub have developed a much friendlier face to Git called GitHub Desktop. GitHub Desktop is designed to give you all the powerful features that Git offers, without requiring you to learn the somewhat arcane commands that raw Git uses. You can download GitHub Desktop for Mac, Windows, or Linux [here](https://desktop.github.com/). I’ll be using GitHub Desktop to explain the features of Git to you.
+Git in its natural state is… a little scary.
+
+![Git in Terminal](http://cl.ly/image/2P0Y3n0f2K05/Screen%20Shot%202015-11-01%20at%203.03.35%20PM.png)
+
+Fortunately, the people at GitHub have developed a much friendlier face to Git called GitHub Desktop. GitHub Desktop is designed to give you all the powerful features that Git offers, without requiring you to learn the somewhat arcane commands that raw Git uses. You can download GitHub Desktop for Mac, Windows, or Linux [here](https://desktop.github.com/). I’ll be using GitHub Desktop to explain the features of Git to you.
 
 To use Git, you’ll need to be familiar with a few basic concepts: committing, pushing, merging, and branching.
 
