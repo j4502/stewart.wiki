@@ -2,7 +2,7 @@ Git is a piece of software that manages changes in a project over time. Software
 
 I’m willing to bet you’ve saved files with names like this before:
 
-[copy copy 2 file screenshot]
+![copy copy 2](http://f.cl.ly/items/2h3k3E293q1L400T2F0C/Screen%20Shot%202015-11-01%20at%202.58.59%20PM.png)
 
 I know I have. These types of files tend to accrue when you want to keep track of the progress of something you’re writing over time, or if you want to “save your place” in case you need to backtrack later. With Git, you don’t need to resort to these barbaric tactics.
 
