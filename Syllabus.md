@@ -68,7 +68,7 @@ Class participation is **required** in this course. You are expected to give **c
 |Oct. 19|[Storyboards](https://github.com/j4502/stewart/wiki/Assignment-%237:-Storyboard-Roughs) (roughs)|20|
 |Oct. 23|[Storyboards/Mockups](https://github.com/j4502/stewart/wiki/Assignment-%238:-Final-Storyboards-(Mockups)) (finals)|100|
 |Nov. 1|[index.html with body copy](https://github.com/j4502/stewart/wiki/Assignment-%239:-index.html)|40|
-|TBD|Second page|100|
+|Nov. 9|[Clean-up HTML, Feedback and Second Page](https://github.com/j4502/stewart/wiki/A10)|100|
 |TBD|Basic styling (grid, typography)|40|
 |TBD|Basic styling (colors, links)|40|
 |Nov. 29|Basic styling (theme)|40|
