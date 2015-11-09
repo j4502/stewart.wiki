@@ -35,14 +35,14 @@ Class participation is **required** in this course. You are expected to give **c
 |7|Oct. 7|Lab: Prototyping critiques|
 |8|Oct. 12|Lecture: Storyboards|
 |8|Oct. 14|Lab: Storyboards work day|
-|9|Oct. 19|Lab: Sketches work day. Introduce A8|
+|9|Oct. 19|Lab: Sketches work day. Introduce A8.|
 |9|Oct. 21|Lab: Mockup work day.|
 |10|Oct. 26|No class. Emily sick. :mask: |
 |10|Oct. 28|Lecture: Intro to website structure|
-|11|Nov. 2|Lecture: Intro to website navigation |
-|11|Nov. 4|Lecture: Intro to CSS|
-|12|Nov. 9|Lab: CSS continued|
-|12|Nov. 11|Lab: Styling|
+|11|Nov. 2|Lecture: Git and Github |
+|11|Nov. 4|Lecture: Introduce A10|
+|12|Nov. 9|No class. [#ConcernedStudent1950](https://twitter.com/hashtag/ConcernedStudent1950)|
+|12|Nov. 11|Lecture: CSS|
 |13|Nov. 16|Lab: Styling|
 |13|Nov. 18|Lecture: TBD|
 |14|Nov. 23|No class for Thanksgiving Break. Enjoy it! :poultry_leg:|
