@@ -10,9 +10,9 @@ To answer this question, we'd like you to write a post on [Medium](https://mediu
 
 If you're stumped on where to begin, we suggest watching these two videos (or reading the transcripts):
 
-https://vimeo.com/68470326 (language warning) 
+- https://vimeo.com/68470326 (language warning) 
 
-http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/
+- http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/ (trigger warning; contains information about sexual assault)
 
 to get an idea of what we're talking about. You can even feel free to structure your essay as a response to one or both talks. 
 
