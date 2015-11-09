@@ -16,10 +16,15 @@ http://www.sarawb.com/2015/09/10/everybody-hurts-content-for-kindness/
 
 to get an idea of what we're talking about. You can even feel free to structure your essay as a response to one or both talks. 
 
+***
+
 **tl;dr:** 
 
 **Extra credit.** 
 Write about the prompt above on Medium or in a private Gist. Due by **11:59 p.m. Sunday, Nov. 15.** Worth 20 points, 2% of your grade
 
-**Note**
+***
+
+**Note:**
+
 Word Docs will **not** be accepted.
