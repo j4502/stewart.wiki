@@ -6,7 +6,7 @@ But given that we have new tools that we're learning about in this class, we'd l
 
 **How can design be used to educate the public about inequality?** 
 
-To answer this question, we'd like you to write a post on [Medium](https://medium.com/) (if you're comfortable) or in a [private Gist](https://gist.github.com) on Github sharing your thoughts about how design can work to educate about inequality. Keep in mind that part of the job of education is creating a space where people feel invited, and safe, to share their storeis. 
+To answer this question, we'd like you to write a post on [Medium](https://medium.com/) (if you're comfortable) or in a [private Gist](https://gist.github.com) on Github sharing your thoughts about how design can work to educate about inequality. Keep in mind that part of the job of education is creating a space where people feel invited, and safe, to share their stories. 
 
 If you're stumped on where to begin, we suggest watching these two videos (or reading the transcripts):
 
