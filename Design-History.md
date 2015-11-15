@@ -32,18 +32,17 @@ This [site](http://designers.watch/) has curated a great list. Here's a few favo
 
 ### Podcasts
 
-- [Design Matters](http://www.debbiemillman.com/designmatters/)
-- [On the Grid](http://5by5.tv/onthegrid)
-- [Iterate](http://www.imore.com/iterate)
 - [App Story](http://www.appstorypodcast.com/)
-- []()
+- [Design Matters](http://www.debbiemillman.com/designmatters/)
+- [Iterate](http://www.imore.com/iterate)
+- [On the Grid](http://5by5.tv/onthegrid)
 
-Commit to listening to an hour of Design Matters each week. It's edited nicely and will help build your industry knowledge.
+Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/designmatters/) each week. It's tightly edited and will help build your industry knowledge.
 
 ### Magazines & Journals
 
-- The Great Discontent
-- Offscreen
+- [Offscreen](http://www.offscreenmag.com/)
+- [The Great Discontent](https://thegreatdiscontent.com/)
 - [The Manual](https://themanual.org/read)
 
 ***
@@ -54,7 +53,6 @@ Commit to listening to an hour of Design Matters each week. It's edited nicely a
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|Graphic Design, Referenced|Bryony Gomez-Palacio Armin Vit|-|All|
 |Graphic Design, Referenced|Bryony Gomez-Palacio Armin Vit|-|All|
 
 ***
@@ -68,10 +66,7 @@ Commit to listening to an hour of Design Matters each week. It's edited nicely a
 |[Thinking With Type](http://www.thinkingwithtype.com/)|Ellen Lupton|-|Beginner|
 |Detail in Typography|Jost Hochuli|-|Intermediate|
 |Web Typography|Jason Santa Maria|-|Intermediate|
-|Elements of Typographic Style|Robert Bringhurst|-|Advanced|
-
-
-[1] Lock yourself in a room and read this. It will make you better.
+|Elements of Typographic Style|Robert Bringhurst|Lock yourself in a room and read this. It will make you better.|Advanced|
 
 ### Articles
 
@@ -95,7 +90,6 @@ Commit to listening to an hour of Design Matters each week. It's edited nicely a
 |[Mobile & Multi-Device Design: Lessons Learned](http://www.lukew.com/ff/entry.asp?1919)|Luke Wroblewski|-|Intermediate|
 |Responsive Web Design|Ethan Marcotte|-|Intermediate|
 |Responsible Responsive Design|Scott Jehl|-|Advanced|
-
 
 ***
 
