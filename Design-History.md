@@ -51,7 +51,7 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|Graphic Design, Referenced|Bryony Gomez-Palacio Armin Vit|-|All|
+|_Graphic Design, Referenced_|Bryony Gomez-Palacio Armin Vit|Highly interesting overview of the history of Graphic Design.|All|
 
 ***
 
@@ -59,10 +59,10 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|_[Thinking With Type](http://www.thinkingwithtype.com/)_|Ellen Lupton|-|Beginner|
-|_Detail in Typography_|Jost Hochuli|-|Intermediate|
+|_[Thinking With Type](http://www.thinkingwithtype.com/)_|Ellen Lupton|Fantastic primer for anyone working with typography (all of you)|Beginner|
+|_Detail in Typography_|Jost Hochuli|Fills you in on all the little details of great typography. |Intermediate|
 |[The Crystal Goblet](http://bit.ly/1RXB85l)|Beatrice Warde|-|Intermediate|
-|_Web Typography_|Jason Santa Maria|-|Intermediate|
+|_Web Typography_|Jason Santa Maria|History and techniques of working with typography on the web.|Intermediate|
 |_Elements of Typographic Style_|Robert Bringhurst|Lock yourself in a room and read this. It will make you better.|Advanced|
 
 ### Websites
@@ -79,37 +79,37 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|_Designing with Web Standards_|Jeffrey Zeldman & Ethan Marcotte|-|Beginner|
-|_Mobile First_|Luke Wroblewski|-|Beginner|
-|_[Mobile & Multi-Device Design: Lessons Learned](http://www.lukew.com/ff/entry.asp?1919)_|Luke Wroblewski|-|Intermediate|
-|_Responsive Web Design_|Ethan Marcotte|-|Intermediate|
-|_Responsible Responsive Design_|Scott Jehl|-|Advanced|
+|_Designing with Web Standards_|Jeffrey Zeldman & Ethan Marcotte|Why you should care about crafting sustainable sites.|Beginner|
+|_Mobile First_|Luke Wroblewski|Explains why mobile matters.|Beginner|
+|_[Mobile & Multi-Device Design: Lessons Learned](http://www.lukew.com/ff/entry.asp?1919)_|Luke Wroblewski|Insights from Luke on building a mobile app.|Intermediate|
+|_Responsive Web Design_|Ethan Marcotte|The extension of [the article](http://alistapart.com/article/responsive-web-design) that started it all.|Intermediate|
+|_Responsible Responsive Design_|Scott Jehl|Why performance matters.|Advanced|
 
 ***
 
-## Accessibility
+## Accessibility (a11y)
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|_How to Meet the WCAG 2.0_|Luke McGrath|---|Intermediate|
-|_A Web for Everyone_|Sarah Horton & Whitney Quesenbery|---|All|
+|_How to Meet the WCAG 2.0_|Luke McGrath|A lifesaver when I was in grad school. It translates the verbose WCAG into plain language.|Intermediate|
+|_A Web for Everyone_|Sarah Horton & Whitney Quesenbery|This book does a great job of humanizing accessibility through the use of personas.|All|
 
 ***
 
-## User Experience
+## User Experience (UX)
 
 - [UX StackExchange]()
 - [Usability Post](http://usabilitypost.com/)
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|_Don't Make Me Think_|Steve Krug|-|Beginner|
+|_Don't Make Me Think_|Steve Krug|The first book that taught me that great design ≠ complicated.|Beginner|
 |_Designing for Emotion_|Aaron Walter|-|Beginner|
-|_Universal Principles of Design_|William Lidwell, Kritina Holden & Jill Butler|-|Beginner|
-|_Web Form Design_|Luke Wroblewski|-|Intermediate|
-|_The Wayfinding Handbook_|David Gibson|-|Intermediate|
+|_Universal Principles of Design_|William Lidwell, Kritina Holden & Jill Butler|I still reference this book frequently.|Beginner|
+|_Web Form Design_|Luke Wroblewski|Before you design a form, you should read this book.|Intermediate|
+|_The Wayfinding Handbook_|David Gibson|Although it's primarily written for architects, a lot of parallels can be made to web. |Intermediate|
 |_The Laws of Simplicity_|John Maeda|-|Intermediate|
-|_The Design of Everyday Things_|Don Norman|-|Advanced|
+|_The Design of Everyday Things_|Don Norman|Beware: reading this will make you realize how much everything around you is terrible…and why you should fix it. #NormanDoors |Advanced|
 
 ***
 
@@ -117,8 +117,8 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|Interaction of Color|Josef Albers|-|Intermediate|
-|Pantone: The Twentieth Century in Color|Eiseman / Recker|-|All|
+|Interaction of Color|Josef Albers|Reveals how a color is affected, especially by our perceptions.|Intermediate|
+|Pantone: The Twentieth Century in Color|Eiseman / Recker|Good overview of the history of color in the US.|All|
 
 ### Articles
 
@@ -130,7 +130,7 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|_Bird by Bird_|Anne Lamott|-|All|
+|_Bird by Bird_|Anne Lamott|Ever feel like you're the worst designer on the planet? Stop and read this book. This has helped me push through many unmotivated slumps. I recommend it to anyone who works in a creative field.|All|
 
 ***
 
@@ -138,10 +138,10 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|_Outliers_|Malcolm Gladwell|-|Beginner|
-|_The Design Method_|Eric Karjaluoto|-|Intermediate|
-|_Getting Real_|37 Signals|-|All|
-|_Design is a Job_|Mike Monteiro|-|All|
+|_Outliers_|Malcolm Gladwell|Introduces the 10k hour concept.|Beginner|
+|_The Design Method_|Eric Karjaluoto|Gives you a process to build upon. |Intermediate|
+|_Getting Real_|37 Signals|Learn how to ship great products, quickly.|All|
+|_Design is a Job_|Mike Monteiro|If you're considering freelance, read this. If nothing else, it'll give you a backbone so that you do not work for free.|All|
 
 **Note:**
 This is by no means a comprehensive list. There are so many _wonderful_ books that really deserve a spot on here. These are just a few that really helped me.
