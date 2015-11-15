@@ -14,17 +14,17 @@ _PS: when you find something you love, you never become tired of learning about 
 
 This [site](http://designers.watch/) has curated a great list. Here's a few favorites:
 
-- The Pixar Story
-- Objectified
-- Her
-- Art & Copy
-- Star Trek (series & movies)
-- To Inform and Delight
-- The Startup Kids
 - 2001: Space Odyssey
-- All Pixar films
-- Tron: Legacy
+- Art & Copy
+- Her
+- To Inform and Delight
+- Pixar (pretty all films)
+- Objectified
+- Star Trek (series & movies)
+- The Pixar Story
+- The Startup Kids
 - The Social Network
+- Tron: Legacy
 
 ***
 
@@ -49,8 +49,6 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 ## Design History
 
-### Books
-
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
 |Graphic Design, Referenced|Bryony Gomez-Palacio Armin Vit|-|All|
@@ -59,16 +57,13 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 ## Typography
 
-### Books
-
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|[Thinking With Type](http://www.thinkingwithtype.com/)|Ellen Lupton|-|Beginner|
-|Detail in Typography|Jost Hochuli|-|Intermediate|
-|Web Typography|Jason Santa Maria|-|Intermediate|
-|Elements of Typographic Style|Robert Bringhurst|Lock yourself in a room and read this. It will make you better.|Advanced|
-
-### Articles
+|_[Thinking With Type](http://www.thinkingwithtype.com/)_|Ellen Lupton|-|Beginner|
+|_Detail in Typography_|Jost Hochuli|-|Intermediate|
+|[The Crystal Goblet](http://bit.ly/1RXB85l)|Beatrice Warde|-|Intermediate|
+|_Web Typography_|Jason Santa Maria|-|Intermediate|
+|_Elements of Typographic Style_|Robert Bringhurst|Lock yourself in a room and read this. It will make you better.|Advanced|
 
 ### Websites
 
@@ -79,17 +74,16 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 ## HTML/CSS
 
+- [A List Apart](http://alistapart.com/)
 - [Don't Fear the Internet](http://dontfeartheinternet.com/)
-
-### Books
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|Designing with Web Standards|Jeffrey Zeldman & Ethan Marcotte|-|Beginner|
-|Mobile First|Luke Wroblewski|-|Beginner|
-|[Mobile & Multi-Device Design: Lessons Learned](http://www.lukew.com/ff/entry.asp?1919)|Luke Wroblewski|-|Intermediate|
-|Responsive Web Design|Ethan Marcotte|-|Intermediate|
-|Responsible Responsive Design|Scott Jehl|-|Advanced|
+|_Designing with Web Standards_|Jeffrey Zeldman & Ethan Marcotte|-|Beginner|
+|_Mobile First_|Luke Wroblewski|-|Beginner|
+|_[Mobile & Multi-Device Design: Lessons Learned](http://www.lukew.com/ff/entry.asp?1919)_|Luke Wroblewski|-|Intermediate|
+|_Responsive Web Design_|Ethan Marcotte|-|Intermediate|
+|_Responsible Responsive Design_|Scott Jehl|-|Advanced|
 
 ***
 
@@ -97,8 +91,8 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|How to Meet the Web Content Accessibility Guidelines 2.0|Luke McGrath|---|Intermediate|
-|A Web for Everyone|Sarah Horton & Whitney Quesenbery|---|All|
+|_How to Meet the WCAG 2.0_|Luke McGrath|---|Intermediate|
+|_A Web for Everyone_|Sarah Horton & Whitney Quesenbery|---|All|
 
 ***
 
@@ -109,47 +103,45 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|Don't Make Me Think|Steve Krug|-|Beginner|
-|Designing for Emotion|Aaron Walter|-|Beginner|
-|Universal Principles of Design|William Lidwell, Kritina Holden & Jill Butler|-|Beginner|
-|Web Form Design|Luke Wroblewski|-|Intermediate|
-|The Wayfinding Handbook|David Gibson|-|Intermediate|
-|The Laws of Simplicity|John Maeda|-|Intermediate|
-|The Design of Everyday Things|Don Norman|-|Advanced|
+|_Don't Make Me Think_|Steve Krug|-|Beginner|
+|_Designing for Emotion_|Aaron Walter|-|Beginner|
+|_Universal Principles of Design_|William Lidwell, Kritina Holden & Jill Butler|-|Beginner|
+|_Web Form Design_|Luke Wroblewski|-|Intermediate|
+|_The Wayfinding Handbook_|David Gibson|-|Intermediate|
+|_The Laws of Simplicity_|John Maeda|-|Intermediate|
+|_The Design of Everyday Things_|Don Norman|-|Advanced|
 
 ***
 
 ## Color
-
-### Books
 
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
 |Interaction of Color|Josef Albers|-|Intermediate|
 |Pantone: The Twentieth Century in Color|Eiseman / Recker|-|All|
 
+### Articles
+
+- [Design Tip: Never Use Black](ianstormtaylor.com/design-tip-never-use-black/)
+
 ***
 
 ## Creativity
 
-### Books
-
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|Bird by Bird|Anne Lamott|-|All|
+|_Bird by Bird_|Anne Lamott|-|All|
 
 ***
 
 ## Fake it til you make it
 
-### Books
-
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
-|Outliers|Malcolm Gladwell|-|Beginner|
-|The Design Method|Eric Karjaluoto|-|Intermediate|
-|Getting Real|37 Signals|-|All|
-|Design is a Job|Mike Monteiro|-|All|
+|_Outliers_|Malcolm Gladwell|-|Beginner|
+|_The Design Method_|Eric Karjaluoto|-|Intermediate|
+|_Getting Real_|37 Signals|-|All|
+|_Design is a Job_|Mike Monteiro|-|All|
 
 **Note:**
 This is by no means a comprehensive list. There are so many _wonderful_ books that really deserve a spot on here. These are just a few that really helped me.
