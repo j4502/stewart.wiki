@@ -60,8 +60,8 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
 |_[Thinking With Type](http://www.thinkingwithtype.com/)_|Ellen Lupton|Fantastic primer for anyone working with typography (all of you)|Beginner|
-|_Detail in Typography_|Jost Hochuli|Fills you in on all the little details of great typography. |Intermediate|
-|[The Crystal Goblet](http://bit.ly/1RXB85l)|Beatrice Warde|-|Intermediate|
+|_Detail in Typography_|Jost Hochuli|Fills you in on all the little details of great typography.|Intermediate|
+|[The Crystal Goblet](http://bit.ly/1RXB85l)|Beatrice Warde|Beautiful essay on why great type is invisible|Intermediate|
 |_Web Typography_|Jason Santa Maria|History and techniques of working with typography on the web.|Intermediate|
 |_Elements of Typographic Style_|Robert Bringhurst|Lock yourself in a room and read this. It will make you better.|Advanced|
 
@@ -104,11 +104,11 @@ Commit to listening to an hour of [Design Matters](http://www.debbiemillman.com/
 |Title|Author(s)|Relevance|Level|
 |---|---|---|---|
 |_Don't Make Me Think_|Steve Krug|The first book that taught me that great design ≠ complicated.|Beginner|
-|_Designing for Emotion_|Aaron Walter|-|Beginner|
-|_Universal Principles of Design_|William Lidwell, Kritina Holden & Jill Butler|I still reference this book frequently.|Beginner|
+|_Designing for Emotion_|Aaron Walter|How does the design make a person feel?|Beginner|
+|_Universal Principles of Design_|William Lidwell, Kritina Holden & Jill Butler|I still frequently reference this book.|Beginner|
 |_Web Form Design_|Luke Wroblewski|Before you design a form, you should read this book.|Intermediate|
-|_The Wayfinding Handbook_|David Gibson|Although it's primarily written for architects, a lot of parallels can be made to web. |Intermediate|
-|_The Laws of Simplicity_|John Maeda|-|Intermediate|
+|_The Wayfinding Handbook_|David Gibson|Although it's primarily written for architects, a lot of parallels can be made to web design. |Intermediate|
+|_The Laws of Simplicity_|John Maeda|"Simplicity is about subtracting the obvious, and adding the meaningful."|Intermediate|
 |_The Design of Everyday Things_|Don Norman|Beware: reading this will make you realize how much everything around you is terrible…and why you should fix it. #NormanDoors |Advanced|
 
 ***
