@@ -8,7 +8,7 @@
 4. Navigate to your project
 5. Go back to Terminal and type `cd ` (with a space)
 6. Drag your project folder (example: mylife-mytown) to Terminal
-7. Hit enter
+7. Press enter
 8. Type `python -m SimpleHTTPServer`
 
 (Output as you browse different pages is totally normal).
@@ -19,4 +19,4 @@
 
 ## Shutting Down
 1. Go to Terminal
-2. Type `control+c`
+2. Press `control+c`
