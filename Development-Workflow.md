@@ -1,6 +1,8 @@
+https://vimeo.com/146347650
+
 # Local Dev Environment (Mac OS)
 
-## Starting
+## Starting your server
 
 1. CMD+Spacebar
 2. Type "Terminal"
@@ -19,6 +21,6 @@
 
 1. Go to localhost:8000
 
-## Shutting Down
+## Shutting down your server
 1. Go to Terminal
 2. Press `control+c`
