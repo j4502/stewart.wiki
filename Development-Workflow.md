@@ -1,6 +1,9 @@
+# Local Dev Environment (Mac OS)
+
+Tutorial
 https://vimeo.com/146347650
 
-# Local Dev Environment (Mac OS)
+***
 
 ## Starting your server
 
