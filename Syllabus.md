@@ -43,8 +43,8 @@ Class participation is **required** in this course. You are expected to give **c
 |11|Nov. 4|Lecture: Introduce A10|
 |12|Nov. 9|No class. [#ConcernedStudent1950](https://twitter.com/hashtag/ConcernedStudent1950)|
 |12|Nov. 11|Lecture: CSS|
-|13|Nov. 16|Lab: Styling|
-|13|Nov. 18|Lecture: TBD|
+|13|Nov. 16|Lecture: Local server, Github Pages & A11|
+|13|Nov. 18|Lab: Styling|
 |14|Nov. 23|No class for Thanksgiving Break. Enjoy it! :poultry_leg:|
 |14|Nov. 25|No class for Thanksgiving Break. Enjoy it! :poultry_leg:|
 |15|Nov. 30|Presentations (1st Draft)|
