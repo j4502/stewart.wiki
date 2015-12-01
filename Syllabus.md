@@ -70,9 +70,9 @@ Class participation is **required** in this course. You are expected to give **c
 |Nov. 1|[index.html with body copy](https://github.com/j4502/stewart/wiki/Assignment-%239:-index.html)|40|
 |Nov. 9|[Clean-up HTML, Feedback and Second Page](https://github.com/j4502/stewart/wiki/A10)|100|
 |Nov. 19|[Basic styling (grid, typography)](https://github.com/j4502/stewart/wiki/A11)|40|
-|TBD|Basic styling (colors, links, theme)|80|
-|TBD|Critiques (first class)|40|
-|TBD|Critiques (second class)|n/a|
+|Nov. 30|Critiques (first class)|40|
+|Dec. 2|Critiques (second class)|n/a|
+|Dec. 4|[Styling (colors, links, theme)](https://github.com/j4502/stewart/wiki/A12)|80|
 
 ### Grade breakdown
 
