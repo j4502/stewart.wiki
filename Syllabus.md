@@ -58,7 +58,7 @@ Class participation is **required** in this course. You are expected to give **c
 
 |--Date--|Assignment Due by 11:59 p.m. (Central)|Points|
 |--------|--------------------------------------|------|
-|Jan. 21|[Slack and Github](https://github.com/J4502-SS16/class/wiki/Assignment-%231:-Join-Slack-and-Github)|20|
+|Aug. 26|[Slack and Github](https://github.com/j4502/stewart/wiki/Assignment-%231:-Join-Slack-and-Github)|20|
 |Sept. 2|[UX](https://github.com/j4502/stewart/wiki/Assignment-%232:-UCD-examples)|20|
 |Sept. 15|[User testing](https://github.com/j4502/stewart/wiki/Assignment-%233:-User-Testing)|20|
 |Sept. 25|Met with group and created #Group-Channel|20|
