@@ -6,7 +6,6 @@
 |Local Elections|Wed., December 16|10 a.m. to Noon|
 |My Life My Town|Wed., December 16|10 a.m. to Noon|
 |True False|Wed., December 16^|10 a.m. to Noon|
-|Digital History|Wed., December 16|10 a.m. to Noon|
 
 
 ^ _Note: We will video chat Maria Di Bianca in as she'll be out-of-state._
