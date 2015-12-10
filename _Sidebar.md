@@ -14,6 +14,7 @@
 * [A12](https://github.com/j4502/stewart/wiki/A12)
 * [Extra credit assignment](https://github.com/j4502/stewart/wiki/Extra-credit-assignment)
 * [Extra credit assignment 2](https://github.com/j4502/stewart/wiki/Extra-Credit-Assignment-2)
+* [Extra credit assignment 3](https://github.com/j4502/stewart/wiki/Extra-Credit-Assignment-%233)
 
 ***
 
