@@ -1,6 +1,6 @@
 |Group|Date|Time|
 |---|---|---|
-|Digital History|TBD|TBD|
+|Digital History|Wed., December 16|10 a.m. to Noon|
 |Editor Staff Hub|Wed., December 16 |10 a.m. to Noon |
 |Federal Elections|Wed., December 16|10 a.m. to Noon|
 |Local Elections|Wed., December 16|10 a.m. to Noon|
